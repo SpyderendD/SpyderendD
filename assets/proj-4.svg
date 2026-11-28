@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 110" width="410" height="110">
+  <rect x="1" y="1" width="408" height="108" rx="8" fill="#161b22" stroke="#30363d"/>
+  <rect x="16" y="20" width="52" height="52" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <rect x="30" y="34" width="24" height="16" fill="#3178c6"/>
+  <rect x="34" y="38" width="4" height="4" fill="#0d1117"/><rect x="46" y="38" width="4" height="4" fill="#0d1117"/>
+  <rect x="34" y="50" width="6" height="4" fill="#3178c6"/><rect x="44" y="50" width="6" height="4" fill="#3178c6"/>
+  <text x="84" y="38" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">invatam-impreuna</text>
+  <text x="84" y="58" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#8b949e">Platforma educationala pentru elevi</text>
+  <text x="84" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#3fb950">★ 0</text>
+  <text x="390" y="88" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8b949e">TypeScript</text>
+</svg>

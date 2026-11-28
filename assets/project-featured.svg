@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 164" width="880" height="164">
+  <style>
+    @keyframes pulseBorder { 0%, 100% { stroke-opacity: 0.9; } 50% { stroke-opacity: 0.3; } }
+    .card { animation: pulseBorder 3s ease-in-out infinite; }
+  </style>
+  <rect width="880" height="164" rx="12" fill="#0d1117"/>
+  <rect class="card" x="14" y="8" width="852" height="148" rx="10" fill="#161b22" stroke="#00f7ff" stroke-width="1.5"/>
+  <rect x="34" y="30" width="84" height="84" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="54" y="50" width="44" height="32" rx="4" fill="#00f7ff" fill-opacity="0.2" stroke="#00f7ff"/>
+  <text x="76" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#00f7ff">&lt;/&gt;</text>
+  <text x="76" y="101" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#3fb950">LIVE APP</text>
+  <text x="140" y="45" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#e6edf3">🧠 Învățăm Împreună</text>
+  <rect x="380" y="28" width="186" height="22" rx="11" fill="#00f7ff" fill-opacity="0.14"/>
+  <text x="473" y="43" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#00f7ff">invatam-impreuna.vercel.app</text>
+  <text x="140" y="72" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" fill="#8b949e">Platformă educațională de la elevi pentru elevi — monitorizare reală a progresului.</text>
+  <rect x="140" y="94" width="160" height="28" rx="6" fill="#0d1117" stroke="#30363d"/><text x="220" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#e6edf3">🔐 Conturi + Auth</text>
+  <rect x="312" y="94" width="166" height="28" rx="6" fill="#0d1117" stroke="#30363d"/><text x="395" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#e6edf3">📊 Progress Tracker</text>
+  <rect x="490" y="94" width="170" height="28" rx="6" fill="#0d1117" stroke="#30363d"/><text x="575" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#e6edf3">🏆 Sistem XP + Level</text>
+  <rect x="672" y="94" width="168" height="28" rx="6" fill="#0d1117" stroke="#30363d"/><text x="756" y="112" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#00f7ff">✨ UI Modern &amp; Curat</text>
+</svg>
