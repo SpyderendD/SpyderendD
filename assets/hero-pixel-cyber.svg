@@ -29,7 +29,7 @@
 
   <!-- Live Weather Pill -->
   <rect x="38" y="14" width="180" height="22" rx="11" fill="#111827" stroke="#30363d"/>
-  <text x="128" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#79c0ff">RO · 12°C · Noapte senina</text>
+  <text x="128" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#79c0ff">RO · -4°C · Noros</text>
 
   <!-- Online Pill -->
   <rect x="690" y="14" width="168" height="24" rx="12" fill="#111827" stroke="#00f7ff" stroke-opacity="0.5"/>
