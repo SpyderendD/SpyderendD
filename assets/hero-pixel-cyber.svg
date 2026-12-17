@@ -29,7 +29,7 @@
 
   <!-- Live Weather Pill -->
   <rect x="38" y="14" width="180" height="22" rx="11" fill="#111827" stroke="#30363d"/>
-  <text x="128" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#79c0ff">RO · 1°C · Ploaie</text>
+  <text x="128" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#79c0ff">RO · 1°C · Noros</text>
 
   <!-- Online Pill -->
   <rect x="690" y="14" width="168" height="24" rx="12" fill="#111827" stroke="#00f7ff" stroke-opacity="0.5"/>
@@ -46,7 +46,7 @@
     <rect x="64" y="76" width="22" height="8" fill="#94a3b8" opacity="0.45"/>
     <rect x="102" y="114" width="38" height="9" fill="#94a3b8" opacity="0.4"/>
   </g>
-  <g class="rain" fill="#38bdf8"><rect x="60" y="70" width="2" height="10"/><rect x="82" y="92" width="2" height="10"/><rect x="114" y="68" width="2" height="10"/><rect x="142" y="96" width="2" height="10"/><rect x="74" y="114" width="2" height="10"/><rect x="126" y="116" width="2" height="10"/></g>
+  
   <rect x="104" y="52" width="4" height="92" fill="#1e293b"/>
   <rect x="46" y="96" width="120" height="4" fill="#1e293b"/>
   <rect x="32" y="150" width="148" height="7" fill="#334155"/>
